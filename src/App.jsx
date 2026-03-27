@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from "./components/Navbar";
 import Home from "./sections/Home";
 import About from "./sections/About";        // or components/About if you used that path
@@ -30,6 +31,7 @@ export default function App() {
         <Volunteering />
         <Contact />
       </main>
+      <SpeedInsights />
     </>
   );
 }
